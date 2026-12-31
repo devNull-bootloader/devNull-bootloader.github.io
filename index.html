@@ -36,43 +36,57 @@
 
   <!-- Navigation -->
   <nav>
-    <a href="/" class="nav-logo"><span>~/</span>urvish</a>
-    <ul class="nav-links">
+    <a href="/" class="nav-logo"><span class="nav-prompt">~/</span>urvish<span class="nav-cursor">_</span></a>
+    <ul class="nav-links" aria-label="Main navigation">
       <li><a href="/about.html">About</a></li>
       <li><a href="/projects.html">Projects</a></li>
       <li><a href="/achievements.html">Achievements</a></li>
       <li><a href="/skills.html">Skills</a></li>
-      <li><a href="/contact.html" class="nav-cta">Contact</a></li>
+      <li><a href="/contact.html" class="nav-cta">Contact <span aria-hidden="true">↗</span></a></li>
     </ul>
   </nav>
 
   <main>
     <!-- ── Hero ── -->
     <section id="hero">
-      <div class="hero-badge">Open-source developer</div>
+      <div class="hero-copy">
+        <div class="hero-badge">Student · Open-source developer</div>
 
-      <h1 class="hero-name">
-        Urvish<br><span class="accent">L.</span>
-      </h1>
+        <h1 class="hero-name">Urvish <span class="accent">L.</span></h1>
 
-      <p class="hero-title">Young Developer · Student · Astrophysics Enthusiast</p>
+        <p class="hero-title">Mathematics, physics &amp; computer science</p>
 
-      <p class="hero-desc">
-        A developer passionate about mathematics, physics, and
-        computer science. I build simulations, solve hard problems, and explore the
-        universe from my computer.
-      </p>
+        <p class="hero-desc">
+          I build simulations, solve hard problems, and explore the
+          universe from my computer.
+        </p>
 
-      <div class="hero-buttons">
-        <a href="/projects.html" class="btn btn-primary">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          View Projects
-        </a>
-        <a href="https://github.com/devNull-bootloader" target="_blank" rel="noopener" class="btn btn-ghost">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.341-3.369-1.341-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.742 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-          GitHub
-        </a>
+        <div class="hero-buttons">
+          <a href="/projects.html" class="btn btn-primary">Explore projects <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/devNull-bootloader" target="_blank" rel="noopener" class="btn btn-ghost">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
+
+      <a id="featured-repository" href="https://github.com/devNull-bootloader/astrophysics-with-python" target="_blank" rel="noopener" class="feature-panel" aria-label="Open featured pinned repository">
+        <div class="feature-topline"><span>PINNED REPOSITORY</span><span id="feature-index">01 / 04</span></div>
+        <div class="feature-window">
+          <div class="window-controls" aria-hidden="true"><i></i><i></i><i></i><span>~/projects</span></div>
+          <div class="orbit-visual" aria-hidden="true">
+            <span class="orbit-core"></span>
+            <span class="orbit-ring orbit-ring-one"><i></i></span>
+            <span class="orbit-ring orbit-ring-two"><i></i></span>
+            <span class="orbit-ring orbit-ring-three"><i></i></span>
+          </div>
+          <div class="feature-code" id="feature-code" aria-label="Pinned repository details">
+            <p><span class="code-muted">01</span> <span class="code-key">project</span> = {</p>
+            <p><span class="code-muted">02</span> &nbsp; <span class="code-key">name</span>: <span class="code-string">"astrophysics-with-python"</span>,</p>
+            <p><span class="code-muted">03</span> &nbsp; <span class="code-key">owner</span>: <span class="code-string">"devNull-bootloader"</span>,</p>
+            <p><span class="code-muted">04</span> &nbsp; <span class="code-key">language</span>: <span class="code-string">"Python"</span></p>
+            <p><span class="code-muted">05</span> }</p>
+          </div>
+          <div class="feature-status"><span><i></i><span id="feature-language">Python</span></span><span>View repository <b aria-hidden="true">↗</b></span></div>
+        </div>
+      </a>
 
       <div class="hero-stats">
         <div>
@@ -80,8 +94,8 @@
           <div class="stat-label">Repositories</div>
         </div>
         <div>
-          <div class="stat-value">5★</div>
-          <div class="stat-label">Stars earned</div>
+          <div class="stat-value">4</div>
+          <div class="stat-label">Pinned repos</div>
         </div>
         <div>
           <div class="stat-value">∞</div>
@@ -102,27 +116,27 @@
 
       <div class="nav-cards">
         <a href="/about.html" class="nav-card reveal">
-          <span class="nav-card-icon" aria-hidden="true">👤</span>
+          <span class="nav-card-icon icon" style="--icon: url('/assets/icons/user-round.svg')" aria-hidden="true"></span>
           <span class="nav-card-title">About Me</span>
           <span class="nav-card-desc">Who I am, my interests, and tech stack</span>
         </a>
         <a href="/projects.html" class="nav-card reveal">
-          <span class="nav-card-icon" aria-hidden="true">💻</span>
+          <span class="nav-card-icon icon" style="--icon: url('/assets/icons/code-xml.svg')" aria-hidden="true"></span>
           <span class="nav-card-title">Projects</span>
           <span class="nav-card-desc">Open-source work in astrophysics, robotics &amp; web</span>
         </a>
         <a href="/achievements.html" class="nav-card reveal">
-          <span class="nav-card-icon" aria-hidden="true">🏆</span>
+          <span class="nav-card-icon icon" style="--icon: url('/assets/icons/trophy.svg')" aria-hidden="true"></span>
           <span class="nav-card-title">Achievements</span>
           <span class="nav-card-desc">Competitions &amp; recognition across math and science</span>
         </a>
         <a href="/skills.html" class="nav-card reveal">
-          <span class="nav-card-icon" aria-hidden="true">🛠️</span>
+          <span class="nav-card-icon icon" style="--icon: url('/assets/icons/wrench.svg')" aria-hidden="true"></span>
           <span class="nav-card-title">Skills</span>
           <span class="nav-card-desc">Tools &amp; technologies I work with</span>
         </a>
         <a href="/contact.html" class="nav-card reveal">
-          <span class="nav-card-icon" aria-hidden="true">📫</span>
+          <span class="nav-card-icon icon" style="--icon: url('/assets/icons/mail.svg')" aria-hidden="true"></span>
           <span class="nav-card-title">Contact</span>
           <span class="nav-card-desc">Use GitHub Issues on my repositories for project communication</span>
         </a>
@@ -131,7 +145,7 @@
   </main>
 
   <footer>
-    <p>Built by <a href="https://github.com/devNull-bootloader">Urvish L.</a> &nbsp;·&nbsp; 2026</p>
+    <p><span class="footer-mark">~/</span> <a href="https://github.com/devNull-bootloader">Urvish L.</a> <span>·</span> 2026</p>
   </footer>
 
   <script>
@@ -146,6 +160,65 @@
       { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
     );
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+  <script>
+    const pinnedRepositories = [
+      {
+        owner: 'devNull-bootloader',
+        name: 'astrophysics-with-python',
+        language: 'Python',
+        focus: 'Astrophysics simulations and data analysis'
+      },
+      {
+        owner: 'Homelessness-Hobbylessness',
+        name: 'XMenu',
+        language: 'HTML',
+        focus: 'Shortcuts utility for Apple devices'
+      },
+      {
+        owner: 'Twigpine',
+        name: 'openclaude',
+        language: 'TypeScript',
+        focus: 'Open terminal for any LLM'
+      },
+      {
+        owner: 'devNull-bootloader',
+        name: 'special-relativity-in-GPS',
+        language: 'Python',
+        focus: 'Relativistic clock corrections for GPS'
+      }
+    ];
+    const featuredRepository = pinnedRepositories[Math.floor(Math.random() * pinnedRepositories.length)];
+    const featureLink = document.getElementById('featured-repository');
+    const featureCode = document.getElementById('feature-code');
+    const featureIndex = document.getElementById('feature-index');
+    const featureLanguage = document.getElementById('feature-language');
+    featureLink.href = `https://github.com/${featuredRepository.owner}/${featuredRepository.name}`;
+    featureLink.setAttribute('aria-label', `Open pinned repository ${featuredRepository.owner}/${featuredRepository.name}`);
+    featureIndex.textContent = `${String(pinnedRepositories.indexOf(featuredRepository) + 1).padStart(2, '0')} / ${String(pinnedRepositories.length).padStart(2, '0')}`;
+    featureLanguage.textContent = featuredRepository.language;
+    featureCode.replaceChildren();
+
+    const featureLines = [
+      ['project = {', 'code-key'],
+      [`  name: "${featuredRepository.name}",`, 'code-string'],
+      [`  owner: "${featuredRepository.owner}",`, 'code-string'],
+      [`  language: "${featuredRepository.language}",`, 'code-string'],
+      [`  focus: "${featuredRepository.focus}"`, 'code-string'],
+      ['}', 'code-key']
+    ];
+    featureLines.forEach(([text, className], index) => {
+      const line = document.createElement('p');
+      const number = document.createElement('span');
+      const code = document.createElement('span');
+      number.className = 'code-muted';
+      number.textContent = String(index + 1).padStart(2, '0');
+      code.className = className;
+      code.textContent = text;
+      line.append(number, ' ', code);
+      featureCode.appendChild(line);
+    });
+    featureCode.setAttribute('aria-label', `${featuredRepository.owner}/${featuredRepository.name} pinned repository details`);
   </script>
 
 </body>
