@@ -36,13 +36,13 @@
 
   <!-- Navigation -->
   <nav>
-    <a href="/" class="nav-logo"><span>~/</span>urvish</a>
-    <ul class="nav-links">
+    <a href="/" class="nav-logo"><span class="nav-prompt">~/</span>urvish<span class="nav-cursor">_</span></a>
+    <ul class="nav-links" aria-label="Main navigation">
       <li><a href="/about.html">About</a></li>
       <li><a href="/projects.html">Projects</a></li>
       <li><a href="/achievements.html">Achievements</a></li>
       <li><a href="/skills.html" class="nav-active">Skills</a></li>
-      <li><a href="/contact.html" class="nav-cta">Contact</a></li>
+      <li><a href="/contact.html" class="nav-cta">Contact <span aria-hidden="true">↗</span></a></li>
     </ul>
   </nav>
 
@@ -54,42 +54,42 @@
 
         <div class="skills-grid">
           <div class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">🐍</div>
+            <div class="skill-icon icon" style="--icon: url('/assets/icons/code-xml.svg')" aria-hidden="true"></div>
             <div class="skill-name">Python</div>
             <div class="skill-level">Main Language</div>
           </div>
           <div class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">📊</div>
+            <div class="skill-icon icon" style="--icon: url('/assets/icons/chart-no-axes-combined.svg')" aria-hidden="true"></div>
             <div class="skill-name">NumPy / Matplotlib</div>
             <div class="skill-level">Scientific Computing</div>
           </div>
           <div class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">🌐</div>
+            <div class="skill-icon icon" style="--icon: url('/assets/icons/globe.svg')" aria-hidden="true"></div>
             <div class="skill-name">HTML / CSS</div>
             <div class="skill-level">Web Development</div>
           </div>
           <div class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">🔧</div>
+            <div class="skill-icon icon" style="--icon: url('/assets/icons/git-branch.svg')" aria-hidden="true"></div>
             <div class="skill-name">Git / GitHub</div>
             <div class="skill-level">Version Control</div>
           </div>
           <div class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">🧬</div>
+            <div class="skill-icon icon" style="--icon: url('/assets/icons/brain.svg')" aria-hidden="true"></div>
             <div class="skill-name">Machine Learning</div>
             <div class="skill-level">Currently Learning</div>
           </div>
           <div class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">🤖</div>
+            <div class="skill-icon icon" style="--icon: url('/assets/icons/bot.svg')" aria-hidden="true"></div>
             <div class="skill-name">Robotics</div>
             <div class="skill-level">WRO / Competition</div>
           </div>
           <div class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">∫</div>
+            <div class="skill-icon icon" style="--icon: url('/assets/icons/calculator.svg')" aria-hidden="true"></div>
             <div class="skill-name">Mathematics</div>
             <div class="skill-level">Olympiad Level</div>
           </div>
           <div class="skill-card reveal">
-            <div class="skill-icon" aria-hidden="true">🪐</div>
+            <div class="skill-icon icon" style="--icon: url('/assets/icons/atom.svg')" aria-hidden="true"></div>
             <div class="skill-name">Astrophysics</div>
             <div class="skill-level">Simulations &amp; Theory</div>
           </div>
@@ -99,7 +99,7 @@
   </main>
 
   <footer>
-    <p>Built by <a href="https://github.com/devNull-bootloader">Urvish L.</a> &nbsp;·&nbsp; 2026</p>
+    <p><span class="footer-mark">~/</span> <a href="https://github.com/devNull-bootloader">Urvish L.</a> <span>·</span> 2026</p>
   </footer>
 
   <script>

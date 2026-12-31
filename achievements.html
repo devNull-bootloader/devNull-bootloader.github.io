@@ -36,13 +36,13 @@
 
   <!-- Navigation -->
   <nav>
-    <a href="/" class="nav-logo"><span>~/</span>urvish</a>
-    <ul class="nav-links">
+    <a href="/" class="nav-logo"><span class="nav-prompt">~/</span>urvish<span class="nav-cursor">_</span></a>
+    <ul class="nav-links" aria-label="Main navigation">
       <li><a href="/about.html">About</a></li>
       <li><a href="/projects.html">Projects</a></li>
       <li><a href="/achievements.html" class="nav-active">Achievements</a></li>
       <li><a href="/skills.html">Skills</a></li>
-      <li><a href="/contact.html" class="nav-cta">Contact</a></li>
+      <li><a href="/contact.html" class="nav-cta">Contact <span aria-hidden="true">↗</span></a></li>
     </ul>
   </nav>
 
@@ -51,14 +51,13 @@
       <span class="section-tag">// achievements</span>
       <h1 class="section-title">Achievements</h1>
       <p class="section-desc">
-        Competing across math, science, and robotics — pushing limits and learning
-        through challenging contests.
+        Competitions, projects, and workshops across mathematics, science, and robotics.
       </p>
 
       <div class="achievements-list">
 
         <div class="achievement-item reveal">
-          <span class="achievement-icon" aria-hidden="true">🥇</span>
+          <span class="achievement-icon icon" style="--icon: url('/assets/icons/trophy.svg')" aria-hidden="true"></span>
           <div>
             <div class="achievement-title">Pangea Mathematikwettbewerb</div>
             <div class="achievement-desc">Won Gold in Germany multiple times — an international math competition.</div>
@@ -67,7 +66,7 @@
         </div>
 
         <div class="achievement-item reveal">
-          <span class="achievement-icon" aria-hidden="true">📐</span>
+          <span class="achievement-icon icon" style="--icon: url('/assets/icons/calculator.svg')" aria-hidden="true"></span>
           <div>
             <div class="achievement-title">Mathematik-Olympiade</div>
             <div class="achievement-desc">Qualified up to the Landesrunde (State Finals) — Germany's premier math olympiad.</div>
@@ -76,25 +75,25 @@
         </div>
 
         <div class="achievement-item reveal">
-          <span class="achievement-icon" aria-hidden="true">🤖</span>
+          <span class="achievement-icon icon" style="--icon: url('/assets/icons/bot.svg')" aria-hidden="true"></span>
           <div>
             <div class="achievement-title">World Robot Olympiad</div>
-            <div class="achievement-desc">Reached National Finals representing Germany in competitive robotics.</div>
+            <div class="achievement-desc">Placed in the top 4% of teams in Germany at the Deutschlandfinale.</div>
           </div>
-          <span class="achievement-badge badge-blue">National Finals</span>
+          <span class="achievement-badge badge-blue">Top 4% · Germany</span>
         </div>
 
         <div class="achievement-item reveal">
-          <span class="achievement-icon" aria-hidden="true">🔬</span>
+          <span class="achievement-icon icon" style="--icon: url('/assets/icons/atom.svg')" aria-hidden="true"></span>
           <div>
             <div class="achievement-title">Jugend Forscht</div>
-            <div class="achievement-desc">Research &amp; project-based science competition — presented astrophysics work.</div>
+            <div class="achievement-desc">Project on relativistic corrections to GPS.</div>
           </div>
-          <span class="achievement-badge badge-blue">State Finals</span>
+          <span class="achievement-badge badge-blue">Research project</span>
         </div>
 
         <div class="achievement-item reveal">
-          <span class="achievement-icon" aria-hidden="true">🧮</span>
+          <span class="achievement-icon icon" style="--icon: url('/assets/icons/calculator.svg')" aria-hidden="true"></span>
           <div>
             <div class="achievement-title">Jugend trainiert Mathematik (JuMa)</div>
             <div class="achievement-desc">Selected as a candidate for Germany's elite mathematics training program.</div>
@@ -102,12 +101,21 @@
           <span class="achievement-badge badge-silver">Candidate</span>
         </div>
 
+        <div class="achievement-item reveal">
+          <span class="achievement-icon icon" style="--icon: url('/assets/icons/atom.svg')" aria-hidden="true"></span>
+          <div>
+            <div class="achievement-title">DLR_School_Lab_Club</div>
+            <div class="achievement-desc">Active member; attended workshops at the Bremen school lab.</div>
+          </div>
+          <span class="achievement-badge badge-blue">Workshops</span>
+        </div>
+
       </div>
     </section>
   </main>
 
   <footer>
-    <p>Built by <a href="https://github.com/devNull-bootloader">Urvish L.</a> &nbsp;·&nbsp; 2026</p>
+    <p><span class="footer-mark">~/</span> <a href="https://github.com/devNull-bootloader">Urvish L.</a> <span>·</span> 2026</p>
   </footer>
 
   <script>

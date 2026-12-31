@@ -36,13 +36,13 @@
 
   <!-- Navigation -->
   <nav>
-    <a href="/" class="nav-logo"><span>~/</span>urvish</a>
-    <ul class="nav-links">
+    <a href="/" class="nav-logo"><span class="nav-prompt">~/</span>urvish<span class="nav-cursor">_</span></a>
+    <ul class="nav-links" aria-label="Main navigation">
       <li><a href="/about.html" class="nav-active">About</a></li>
       <li><a href="/projects.html">Projects</a></li>
       <li><a href="/achievements.html">Achievements</a></li>
       <li><a href="/skills.html">Skills</a></li>
-      <li><a href="/contact.html" class="nav-cta">Contact</a></li>
+      <li><a href="/contact.html" class="nav-cta">Contact <span aria-hidden="true">↗</span></a></li>
     </ul>
   </nav>
 
@@ -58,7 +58,7 @@
 
       <div class="about-grid">
         <div class="about-card reveal">
-          <h3><span class="card-icon" aria-hidden="true">🧠</span> Interests</h3>
+          <h3><span class="card-icon icon" style="--icon: url('/assets/icons/brain.svg')" aria-hidden="true"></span> Interests</h3>
           <p style="font-size:.9rem; color:var(--text-dim); line-height:1.7;">
             From olympiad-style math proofs to astrophysics simulations — I love
             tackling hard problems and understanding the fundamentals behind them.
@@ -73,7 +73,7 @@
         </div>
 
         <div class="about-card reveal">
-          <h3><span class="card-icon" aria-hidden="true">💻</span> Tech Stack</h3>
+          <h3><span class="card-icon icon" style="--icon: url('/assets/icons/code-xml.svg')" aria-hidden="true"></span> Tech Stack</h3>
           <p style="font-size:.9rem; color:var(--text-dim); line-height:1.7;">
             Python is my go-to for everything from scientific simulations to data
             analysis. Currently exploring ML, AI, and advanced algorithms.
@@ -88,7 +88,7 @@
         </div>
 
         <div class="about-card reveal">
-          <h3><span class="card-icon" aria-hidden="true">🚀</span> Currently working on</h3>
+          <h3><span class="card-icon icon" style="--icon: url('/assets/icons/rocket.svg')" aria-hidden="true"></span> Currently working on</h3>
           <ul style="font-size:.9rem; color:var(--text-dim); line-height:2; padding-left:1.2rem;">
             <li>Physics &amp; math simulations</li>
             <li>ML &amp; AI projects</li>
@@ -98,7 +98,7 @@
         </div>
 
         <div class="about-card reveal">
-          <h3><span class="card-icon" aria-hidden="true">🤝</span> Collaborate</h3>
+          <h3><span class="card-icon icon" style="--icon: url('/assets/icons/handshake.svg')" aria-hidden="true"></span> Collaborate</h3>
           <p style="font-size:.9rem; color:var(--text-dim); line-height:1.7;">
             For project-related communication, please use GitHub Issues on my repositories.
           </p>
@@ -113,7 +113,7 @@
   </main>
 
   <footer>
-    <p>Built by <a href="https://github.com/devNull-bootloader">Urvish L.</a> &nbsp;·&nbsp; 2026</p>
+    <p><span class="footer-mark">~/</span> <a href="https://github.com/devNull-bootloader">Urvish L.</a> <span>·</span> 2026</p>
   </footer>
 
   <script>
